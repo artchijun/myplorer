@@ -1,6 +1,6 @@
 {
-  "version": "0.9.182",
-  "sha256": "921904face73d184389b632e497230370c6d50b8d373f10e1e442f6e6db20c35",
+  "version": "0.9.183",
+  "sha256": "f1f5b50632a8e81261b67a1b9813623172f5327ec7f426cc799f5a43ef99c2a9",
   "setup": "Myplorer-Setup.exe",
   "portable": "Myplorer-portable.zip",
   "date": "2026-12-22"
